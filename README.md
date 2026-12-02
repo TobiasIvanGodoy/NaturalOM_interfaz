@@ -1,36 +1,21 @@
-# Natural OM — Interfaz web
+# Natural OM — Aplicación Android
 
-Interfaz web del proyecto **Natural OM**, una aplicación de gestión de inventario, ventas y gastos desarrollada para cubrir las necesidades de un negocio real.
+Versión para Android de **Natural OM**, una aplicación de gestión de inventario, ventas y gastos desarrollada originalmente como aplicación web.
+
+Esta versión permite utilizar la aplicación desde dispositivos Android mediante una instalación directa del APK, sin necesidad de publicarla en Google Play.
 
 ## Tecnologías
 
 - HTML, CSS y JavaScript.
-- Vite.
-- Capacitor para la adaptación a Android.
+- Capacitor.
+- Android Studio.
 
-## Estructura del repositorio
+## Instalación
 
-- `NaturalOMVite/`: versión web actual, desarrollada utilizando Vite.
-- `versiones/`: versiones anteriores del proyecto.
+Descargar el archivo APK disponible en este repositorio e instalarlo en un dispositivo Android. Es posible que sea necesario habilitar la instalación de aplicaciones desde fuentes externas.
 
-## Ejecución local
+## Versión web
 
-Para ejecutar la versión web actual:
-
-```bash
-cd NaturalOMVite
-npm install
-npm run dev
-```
-
-Vite iniciará un servidor local y mostrará la dirección para acceder a la aplicación desde el navegador.
-
-## Android
-
-El proyecto cuenta con una versión para Android generada mediante Capacitor. El APK se encuentra disponible en el repositorio para su instalación directa.
-
-## Documentación
-
-Para conocer las funcionalidades de la aplicación, consultar el repositorio principal:
+La implementación web se encuentra en otro repositorio:
 
 [NaturalOM_web](https://github.com/TobiasIvanGodoy/NaturalOM_web)
